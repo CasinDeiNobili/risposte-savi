@@ -1,0 +1,2 @@
+# CSV cells contain diplomatic readings: preserve embedded whitespace verbatim.
+*.csv -whitespace
