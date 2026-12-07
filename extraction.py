@@ -2,7 +2,7 @@
 """Rule-based extraction of analytical HYPOTHESES from ground-truth transcriptions.
 Every extracted value carries: rule_id, evidence snippet, character span, status.
 Nothing here overwrites validated data; outputs are hypotheses pending expert review.
-Shared by tools/build_units.py.
+Used by tests/test_ner.py.
 """
 import re
 from functools import lru_cache

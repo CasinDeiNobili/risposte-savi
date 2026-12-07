@@ -16,7 +16,7 @@ python3 -m http.server 8000 --directory docs
 ```
 
 The build reads `data/source/` at repository root, generates both current data
-copies and mirrors the site to root for existing Pages configurations. Do not
+copies. Do not
 edit generated CSV/JSON/JS files. `CONTRIBUTING.md` at repository root documents
 incoming packets, explicit review decisions, source history and recovery.
 
