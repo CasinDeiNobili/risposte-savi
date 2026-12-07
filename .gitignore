@@ -1,7 +1,11 @@
-# Prodotti locali: non vanno nel repository
+.DS_Store
 __pycache__/
 *.py[cod]
-.DS_Store
-
-# Dipendenze dei test del sito
 node_modules/
+.pnpm-store/
+snap_*.html
+.risposte-build-*/
+
+# Local work logs, reports and drafts are not part of the public release.
+/reports/
+/incoming/
