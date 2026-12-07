@@ -32,7 +32,7 @@ pnpm install --frozen-lockfile
 pnpm test
 ```
 
-Python 3.10+ is sufficient for data processing (no third-party packages). Interface tests use Node 22+ and the locked pnpm dependencies. The generated transcription QA report (`data/transcription_quality.json`) flags passages for image comparison; its structural and HTR checks are triage, not a substitute for philological verification.
+Python 3.10+ is sufficient for data processing (no third-party packages). Interface tests use Node 22+ and the locked pnpm dependencies. The generated transcription QA report (`docs/data/transcription_quality.json`) flags passages for image comparison; its structural and HTR checks are triage, not a substitute for philological verification.
 
 ```
 data/source/            documentary source JSON, analytical audit CSV, qualified model
@@ -85,7 +85,7 @@ Seven uncertainty states, applied per feature (separate from `*_review_status`):
 
 ## ATR workflow
 
-Ground truth: manual diplomatic transcription (Isabella Cecchini). Baseline recognition: Transkribus (Text Titan I ter supermodel); alignment and open model training: eScriptorium/Kraken; interchange: PAGE XML. First figures from the pipeline (Federico Boschetti, CNR-ILC / CLARIN-IT): segmentation error ≈3%; text-recognition CER ≈15%, computed at model creation on a 90/10 split of the current ground truth (ten *carte*, twenty pages). The archived unit-level evaluation (`data/htr_evaluation_report.md`) reports a micro-aggregated CER of 9.8% and WER of 28.2% on 27 units; samples, aggregation and procedures differ.
+Ground truth: manual diplomatic transcription (Isabella Cecchini). Baseline recognition: Transkribus (Text Titan I ter supermodel); alignment and open model training: eScriptorium/Kraken; interchange: PAGE XML. First figures from the pipeline (Federico Boschetti, CNR-ILC / CLARIN-IT): segmentation error ≈3%; text-recognition CER ≈15%, computed at model creation on a 90/10 split of the current ground truth (ten *carte*, twenty pages). The archived unit-level evaluation (`docs/data/htr_evaluation_report.md`) reports a micro-aggregated CER of 9.8% and WER of 28.2% on 27 units; samples, aggregation and procedures differ.
 
 ## Images and rights
 
