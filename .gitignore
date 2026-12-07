@@ -1,0 +1,7 @@
+# Prodotti locali: non vanno nel repository
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Dipendenze dei test del sito
+node_modules/
